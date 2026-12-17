@@ -2,7 +2,6 @@
   "id": "./",
   "name": "Legend of the Seas Ultimate Ship Explorer",
   "short_name": "Legend Explorer",
-  "description": "Offline cruise ship venue checklist with deck locations and saved progress.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -12,14 +11,12 @@
     {
       "src": "./icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     },
     {
       "src": "./icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     }
   ]
 }

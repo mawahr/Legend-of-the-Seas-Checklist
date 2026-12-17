@@ -1,13 +1,2 @@
-LEGEND EXPLORER - OFFLINE IPHONE PWA
-
-1. Unzip the folder.
-2. Upload ALL files together to the root of a GitHub Pages repository or another HTTPS static host.
-3. On your iPhone, open the hosted index.html URL in Safari while online.
-4. Share > Add to Home Screen > Open as Web App > Add.
-5. Open the installed app once while online. Then switch on Airplane Mode and test it.
-
-IMPORTANT: Opening index.html directly from Files, Google Drive, or file:// will not install the service worker. HTTPS hosting is required for offline installation.
-
-Checkmarks are stored locally on your iPhone, not in GitHub or iCloud. Use Export Progress in the app to back up. Import Progress restores a backup. Do not clear website data or remove the web app before exporting.
-
-This checklist is an independent guide. Some deck ranges are approximate; verify onboard.
+LEGEND EXPLORER MAP UPDATE
+Upload all files and the maps folder to the same GitHub Pages repository, replacing existing files. Do not delete the maps folder. Wait for Pages deployment and open the site online once before testing offline. Checkmarks retain the same localStorage key as your existing app; export a backup before updating. The maps are cropped from your supplied Royal Caribbean Caribbean profile 2416 deck plan, not individually pinned. Venue names and deck assignments should be checked onboard.
